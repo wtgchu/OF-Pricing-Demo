@@ -15,7 +15,7 @@ streamlit run app.py
 
 On Streamlit Community Cloud, deploy `app.py` with the entire `data/` and `assets/` folders. No API key is needed.
 
-Check this [link](https://ocean-freight-pricing-demo-mgfbjs9xm3xerombvvecgg.streamlit.app/) for quick demo.
+Check this [link](https://of-pricing-demo-pe3wjkvdizeaqwnykw6uuv.streamlit.app/) for quick demo.
 
 ## Using the demo
 
